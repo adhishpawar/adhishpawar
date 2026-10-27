@@ -14,7 +14,7 @@
 ## 🚀 Quick Highlights
 
 🎓 **B.E. Computer Engineering** | Modern College of Engineering, Pune | **CGPA: 9.93** (Top 1%)  
-💼 **Backend Intern @ CoReCo Tech** | Django REST APIs | ML Pipelines | Docker  
+💼 **Devloper @ CoReCo Tech** | Django REST APIs | ML Pipelines | Docker  
 🏆 **GATE CSE 2025 Qualified** | Strong CS fundamentals  
 🧠 **250+ LeetCode** | DSA Problem Solver  
 🔧 **Glovatrix Project** | Real-time gesture recognition with TensorFlow
